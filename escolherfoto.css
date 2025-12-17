@@ -1,0 +1,50 @@
+.bodyfoto {
+    background: var(--fundo);
+    margin: 10px;
+    overflow-y: visible;
+    padding-bottom: 4rem;
+}
+
+.cabecalho-foto {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    padding: 1rem;
+}
+
+.container-fotos {
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+}
+
+.grupo {
+    display: flex;
+    flex-direction: column;
+}
+
+.titulo-fotos {
+    margin: 2rem;
+    color: var(--cor-fonte);
+    font-weight: 500;
+    font-size: 2rem;
+    text-shadow: 4px 5px 25px rgb(12, 12, 12);
+    font-family: var(--monte);
+}
+
+.lista-fotos {
+    display: flex;
+    gap: 4rem;
+
+}
+
+.scroll {
+    
+    width: 100vw;
+    overflow: scroll;
+}
+
+.foto {
+    background-color: azure;
+    padding: 5rem;
+}

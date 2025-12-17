@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="import" href="escolherfoto.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Perfis</title>
+</head>
+
+<body>
+    <Header class="cabecalho"><a href="##" class="home">Pongo<Span
+                style="color: rgb(132, 31, 163); font-weight: 800; text-decoration:  underline wavy 2px;">Look</Span></a>
+        <a href="#config" class="config"><img src="./assets/engrenagem.svg" alt=""></a>
+    </Header>
+
+    <section class="container">
+        <H1 class="Titulo" id="titulo1">Selecione seu perfil</H1>
+        <H1 class="Titulo TituloPerfil" id="titulo2">Gerencie seus perfis</H1>
+        <div class="container__perfil">
+            <ul class="lista1">
+                <li class="perfis" id="perfis">
+                    <div class="foto-perfil"><img src="./assets/semicone.svg" alt=""><div onclick="redirecionarFoto(1)" class="editar-perfil editar-ghost" id="caneta"><img src="./assets/caneta.svg" class="caneta"  alt=""></div></div>
+                    <span class="nome-perfil" id="nomePerfil">Lorem</span>
+                </li>
+                <!-- <li class="perfis">
+                    <div class="foto-perfil"><img src="./assets/semicone.svg" alt="">
+                        <div class="editar-perfil"><img src="./assets/caneta.svg" class="caneta" alt=""></div>
+                    </div>
+
+                    <span class="nome-perfil">Ipsum</span>
+                </li>
+                <li class="perfis">
+                    <div class="foto-perfil"><img src="./assets/semicone.svg" alt=""><div class="editar-perfil"><img src="./assets/caneta.svg" class="caneta" alt=""></div></div>
+                    
+                    <span class="nome-perfil">Amzet</span>
+                </li> -->
+                <li class="add-perfil">
+                    <div class="foto-perfil fundo__add-perfil"><svg class="plus-sign" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path  d="M352 128C352 110.3 337.7 96 320 96C302.3 96 288 110.3 288 128L288 288L128 288C110.3 288 96 302.3 96 320C96 337.7 110.3 352 128 352L288 352L288 512C288 529.7 302.3 544 320 544C337.7 544 352 529.7 352 512L352 352L512 352C529.7 352 544 337.7 544 320C544 302.3 529.7 288 512 288L352 288L352 128z" fill="currentColor" /></svg>
+                    </div>
+                    <span class="nome-perfil">Adicionar Perfil</span>
+                </li>
+            </ul>
+
+        </div>
+        <span onclick="gerenciarPerfil(1)" class="gerenciamento-perfil" id="trocar1">Gerenciar Perfis</span>
+        <span onclick="gerenciarPerfil(2)" class="gerenciamento-perfil ghost-perfil" id="trocar2">Concluído</span>
+    </section>
+    <footer class="rodape"></footer>
+    <script src="https://kit.fontawesome.com/ef8867c1eb.js" crossorigin="anonymous"></script>
+    <script src="./func.js"></script>
+</body>
+
+</html>
